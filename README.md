@@ -1,13 +1,26 @@
 # Web-CTF-CheatSheet
 
-## Reference
+## Reference & Cheatsheet
 
 - https://github.com/w181496/Web-CTF-Cheatsheet
+
+## Tools
+
+- Encoding & Decoding
+  - https://dencode.com/
+    
+- Url Encode tables
+  - https://www.eso.org/~ndelmott/url_encode.html
+    
+- Cyber Chef
+  - https://gchq.github.io/CyberChef/
+ 
+
 
 ## Path Traversal
 
 ``` url
-# RPO(Relative Path Overwrite)
+# RPO(Relative Path Overwrite) : https://www.hahwul.com/cullinan/attack/rpo/
 %2F..%2F..%2F..%2Fapi.php
 ```
 
