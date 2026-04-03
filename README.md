@@ -14,7 +14,13 @@
     
 - Cyber Chef
   - https://gchq.github.io/CyberChef/
- 
+
+- PHP Online SandBox
+  - https://onlinephp.io/
+
+- MySql Online Compiler
+  - https://onecompiler.com/mysql
+
 
 
 ## Path Traversal
